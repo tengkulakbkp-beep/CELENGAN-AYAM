@@ -5,6 +5,7 @@ import android.os.Bundle
 import android.content.Context
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
@@ -15,6 +16,7 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
@@ -143,7 +145,11 @@ fun CelenganApp(context: Context) {
                     horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.Center
                 ) {
-                    Text("🐔", fontSize = 65.sp)
+                    Image(
+                        painter = painterResource(id = R.mipmap.ic_launcher),
+                        contentDescription = "Logo CELENGAN AYAM",
+                        modifier = Modifier.size(104.dp)
+                    )
                     Text(
                         "CELENGAN AYAM",
                         fontSize = 25.sp,
@@ -312,13 +318,23 @@ fun CelenganApp(context: Context) {
                             Arrangement.SpaceBetween,
                         verticalAlignment = Alignment.CenterVertically
                     ) {
-                        Column {
-                            Text("CELENGAN AYAM",
-                                color = Blue,
-                                fontWeight = FontWeight.Bold)
-                            Text("Halo, ${store.name}",
-                                fontSize = 20.sp,
-                                fontWeight = FontWeight.Bold)
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(10.dp)
+                        ) {
+                            Image(
+                                painter = painterResource(id = R.mipmap.ic_launcher),
+                                contentDescription = "Logo CELENGAN AYAM",
+                                modifier = Modifier.size(42.dp)
+                            )
+                            Column {
+                                Text("CELENGAN AYAM",
+                                    color = Blue,
+                                    fontWeight = FontWeight.Bold)
+                                Text("Halo, ${store.name}",
+                                    fontSize = 20.sp,
+                                    fontWeight = FontWeight.Bold)
+                            }
                         }
                         TextButton(onClick = {
                             profile = true

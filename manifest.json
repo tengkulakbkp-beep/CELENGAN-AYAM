@@ -1,0 +1,19 @@
+{
+  "name": "CELENGAN AYAM",
+  "short_name": "Celengan Ayam",
+  "description": "Aplikasi tabungan target harian sederhana dengan PIN lokal.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1E56A0",
+  "theme_color": "#1E56A0",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
